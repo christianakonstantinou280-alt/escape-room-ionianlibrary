@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Ένας κρυμμένος θησαυρός</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px 15px;
+  background:
+    radial-gradient(ellipse at center, #d9c49b 0%, #a88b62 100%);
+  font-family: Georgia, serif;
+  color: #49351f;
+}
+
+.parchment {
+  width: 100%;
+  max-width: 650px;
+  padding: 45px 30px;
+  position: relative;
+  text-align: center;
+  background:
+    linear-gradient(135deg, #f3e5c4, #dfc99e, #f0dfb9);
+  border: 2px solid #98764a;
+  box-shadow:
+    0 0 0 7px #c5aa7c,
+    0 12px 35px rgba(0,0,0,0.35);
+}
+
+.parchment::before {
+  content: "";
+  position: absolute;
+  inset: 12px;
+  border: 1px solid #a68a5e;
+  pointer-events: none;
+}
+
+.compass {
+  font-size: 55px;
+  margin-bottom: 15px;
+  color: #76552f;
+}
+
+.small-title {
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  margin-bottom: 25px;
+  color: #85643d;
+}
+
+h1 {
+  font-size: 29px;
+  font-weight: normal;
+  margin-bottom: 25px;
+}
+
+.line {
+  width: 90px;
+  height: 1px;
+  background: #98764a;
+  margin: 25px auto;
+}
+
+.message {
+  font-size: 20px;
+  line-height: 1.9;
+  text-align: center;
+  padding: 0 5px;
+}
+
+.signature {
+  margin-top: 35px;
+  font-size: 16px;
+  font-style: italic;
+  color: #795b37;
+}
+
+.star {
+  font-size: 20px;
+  margin-top: 25px;
+  letter-spacing: 10px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="parchment">
+
+  <div class="compass">✥</div>
+
+  <div class="small-title">
+    A hidden discovery
+  </div>
+
+  
+
+  <div class="line"></div>
+
+  <div class="message">
+    Για να ευχαριστήσω τη βιβλιοθήκη,
+    που μου επέτρεψε να δανειστώ αμέτρητες
+    φορές βιβλία σχετικά με τον αγαπημένο
+    μου καλλιτέχνη, αποφάσισα να δωρίσω
+    δύο από τα πιο φημισμένα έργα του.
+  </div>
+
+  <div class="line"></div>
+
+  <div class="signature">
+   
+  </div>
+
+  <div class="star">✦ ✧ ✦</div>
+
+</div>
+
+</body>
+</html>
